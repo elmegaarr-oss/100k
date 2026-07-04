@@ -1,0 +1,5 @@
+/envsnap
+/vendor/
+*.exe
+*.test
+.envsnap.lock

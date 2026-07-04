@@ -1,0 +1,40 @@
+version: "1.0"
+generated_at: 2026-07-04T14:15:30.3858394+03:00
+os:
+  name: windows
+  arch: amd64
+runtimes:
+  - name: go
+    version: 1.24.3
+  - name: java
+    version: 1.8.0_451
+  - name: node
+    version: v24.14.1
+  - name: python
+    version: 3.12.2
+ports:
+  - port: 38157
+    protocol: "1"
+    process: Code
+    pid: 12520
+env_vars:
+  ANDROID_HOME: C:\Users\Arr\AppData\Local\Android\Sdk
+  ANDROID_SDK_HOME: C:\Users\Arr\AppData\Local\Android\Sdk
+  GOPATH: C:\Go\bin
+  GOROOT: C:\Go
+  HOME: C:\Users\Arr
+  HOMEDRIVE: 'C:'
+  HOMEPATH: \Users\Arr
+  JAVA_HOME: C:\Program Files (x86)\Java\jre1.8.0_451
+  LANG: ru_RU.UTF-8
+  PATH: "C:\\Go\\bin;C;C:\\Go\bin;\\c\\Users\\Arr\\bin;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\local\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Program Files\\Git\\mingw64\\bin;C:\\Program Files\\Git\\usr\\bin;C:\\Users\\Arr\\bin;C:\\Users\\Arr\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\debugCommand;C:\\Users\\Arr\\AppData\\Roaming\\Code\\User\\globalStorage\\github.copilot-chat\\copilotCli;C:\\Go\\bin;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\java8path;C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath;C:\\Windows\\system32;C:\\Windows;C:\\Windows\\System32\\Wbem;C:\\Windows\\System32\\WindowsPowerShell\\v1.0;C:\\Windows\\System32\\OpenSSH;C:\\Program Files\\Git\\cmd;C:\\ProgramData\\chocolatey\\bin;C:\\Program Files\\dotnet;C:\\Go\\bin;C:\\Program Files\\Docker\\Docker\\resources\\bin;C:\\Program Files\\CMake\\bin;C:\\Program Files\\Kubernetes\\Minikube;C:\\minikube;C:\\Program Files\\Kubernetes\\Minikube;C:\\Users\\Arr\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Program Files (x86)\\Windows Kits\\10\\Windows Performance Toolkit;C:\\msys64\\mingw64;C:\\Program Files\\nodejs;C:\\Program Files (x86)\\cloudflared;C:\\Program Files\\cursor\\resources\\app\\bin;C:\\Users\\Arr\\AppData\\Local\\Programs\\Eclipse Adoptium\\jdk-11.0.27.6-hotspot\\bin;C:\\Users\\Arr\\AppData\\Local\\Programs\\Python\\Python312\\Scripts;C:\\Users\\Arr\\AppData\\Local\\Programs\\Python\\Python312;C:\\develop\\devtools;C:\\Users\\Arr\\AppData\\Local\\Microsoft\\WindowsApps;C:\\Users\\Arr\\go\\bin;C:\\Program Files\\PostgreSQL\\14\\bin;C:\\Users\\Arr\\AppData\\Local\\Android\\Sdk\\platform-tools;C:\\Users\\Arr\\AppData\\Local\\Android\\Sdk\\tools;C:\\Users\\Arr\\go\\bin;C:\\Users\\Arr\\AppData\\Local\\Microsoft\\WinGet\\Links;C:\\Users\\Arr\\AppData\\Local\\Programs\\Warp\\bin;C:\\mingw64\\bin;C:\\Users\\Arr\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin;C:\\Users\\Arr\\.local\\bin;C:\\Users\\Arr\\AppData\\Roaming\\npm;C:\\Program Files\\nodejs;C:\\Users\\Arr\\AppData\\Local\\Microsoft\\WinGet\\Packages\\Ngrok.Ngrok_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\\Users\\Arr\\AppData\\Local\\Programs\\Ollama;C:\\dev\\flutter\\bin;C:\\Users\\Arr\\AppData\\Local\\Programs\\Microsoft VS Code\\bin;C:\\Program Files\\Git\\usr\\bin\\vendor_perl;C:\\Program Files\\Git\\usr\\bin\\core_perl;C:\\Program Files\\Kubernetes\\Minikube;C:\\Users\\Arr\\AppData\\Local\\Microsoft\\WinGet\\Links"
+  PATHEXT: .COM;.EXE;.BAT;.CMD;.VBS;.VBE;.JS;.JSE;.WSF;.WSH;.MSC
+  SHELL: C:\Program Files\Git\usr\bin\bash.exe
+  SSH_ASKPASS: C:/Program Files/Git/mingw64/bin/git-askpass.exe
+  USERDOMAIN: DESKTOP-V02G8OJ
+  USERDOMAIN_ROAMINGPROFILE: DESKTOP-V02G8OJ
+  USERNAME: Arr
+  USERPROFILE: C:\Users\Arr
+config_files:
+  - path: go.mod
+    sha256: b562a83a833fc88bf0440677763f44c73548640a54a79891b6a780b91e10fbf9
